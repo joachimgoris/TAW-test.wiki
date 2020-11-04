@@ -2,6 +2,10 @@
 
 introduction?
 
+# TAW specific info
+
+required uniform, paint job, how much of profit goes to TAW, if using TAW equipment bigger cut goes to TAW etc.
+
 # Guidance
 
 ## Recommended commodities
