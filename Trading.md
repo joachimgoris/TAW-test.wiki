@@ -1,18 +1,26 @@
+# General information
+
+introduction?
+
 # Guidance
 
 ## Recommended commodities
 
-content
+content - patch dependent
 
 ## Recommended destinations
 
-content
+content - patch dependent
+
+## Ships
+
+content - patch dependent, possible ships with short explanation
 
 ## Required procedures
 
 In all cases 2 people are aboard a trading ship. This counteracts stowaways and bugs. Many cargos have been lost because a pilot attempted to trade alone. The player or players who are not piloting the ship will be referred to as `crew`. They will take other actions to protect and assist the pilot, while he concentrates on piloting the ship.
 
-Only the owner of the ship may currently trade, so the owner is `trader`. The trader may act as either the pilot or crew, but it is recommended they crew.
+> Only the owner of the ship may currently trade, so the owner is `trader`. The trader may act as either the pilot or crew, but it is recommended they crew.
 
 
 ### Take-off
